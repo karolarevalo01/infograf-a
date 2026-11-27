@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Grupo Éxito: omnicanalidad y trazabilidad en hogar</title>
+<style>
+:root{--bg:#faf9f4;--fg:#1d1d1b;--mut:#5b5b54;--card:#fff;--line:#e4e1d6;--acc:#f2c200;--accfg:#1d1d1b;--soft:#fff6cc;--ok:#2b7a4b;--warn:#a3550a;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#161613;--fg:#f3f1e8;--mut:#b4b2a6;--card:#201f1b;--line:#38362f;--soft:#3a3410;--ok:#6fcf97;--warn:#f0a35a;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#161613;--fg:#f3f1e8;--mut:#b4b2a6;--card:#201f1b;--line:#38362f;--soft:#3a3410;--ok:#6fcf97;--warn:#f0a35a;color-scheme:dark}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.55 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+nav{position:sticky;top:env(safe-area-inset-top,0px);z-index:11;background:var(--bg);border-bottom:1px solid var(--line);display:flex;gap:8px;padding:10px 16px;justify-content:center;flex-wrap:wrap}
+nav button{font:inherit;font-weight:600;border:1px solid var(--line);background:var(--card);color:var(--fg);padding:8px 16px;border-radius:999px;cursor:pointer}
+nav button[aria-selected="true"]{background:var(--acc);color:var(--accfg);border-color:var(--acc)}
+main{max-width:980px;margin:0 auto;padding:20px 16px 40px}
+.screen{display:none}.screen.on{display:block}
+.kick{color:var(--mut);font-size:.85rem;margin:0 0 6px}
+h1{font-size:clamp(1.5rem,4.5vw,2.3rem);line-height:1.2;margin:0 0 6px}
+h2{font-size:1.2rem;margin:28px 0 10px;padding-left:10px;border-left:5px solid var(--acc)}
+.sub{color:var(--mut);margin:0 0 6px}
+.grid{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr))}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 16px}
+.stat b{display:block;font-size:1.7rem;line-height:1.1}
+.stat span{color:var(--mut);font-size:.9rem}
+.src{color:var(--mut);font-size:.78rem;margin:8px 0 0}
+ul{margin:6px 0 0;padding-left:20px}li{margin:4px 0}
+.note{background:var(--soft);border-radius:12px;padding:12px 14px;margin-top:12px;font-size:.95rem}
+.tag{display:inline-block;font-size:.72rem;font-weight:700;padding:2px 8px;border-radius:999px;background:var(--soft);margin-bottom:6px}
+details{margin-top:8px}summary{cursor:pointer;color:var(--ok);font-weight:600}
+details p,details ul{font-size:.92rem;color:var(--mut)}
+.phase{border-left:5px solid var(--acc)}
+.phase h3,.card h3{margin:0 0 4px;font-size:1.02rem}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:8px}
+.chips span{font-size:.82rem;border:1px solid var(--line);background:var(--card);padding:3px 10px;border-radius:999px}
+.pn{display:flex;justify-content:space-between;margin-top:26px;gap:10px}
+.pn button{font:inherit;font-weight:600;background:var(--acc);color:var(--accfg);border:0;border-radius:999px;padding:10px 20px;cursor:pointer}
+.pn button.g{background:var(--card);color:var(--fg);border:1px solid var(--line)}
+footer{margin-top:28px;border-top:1px solid var(--line);padding-top:12px;color:var(--mut);font-size:.8rem}
+
+.arch{display:grid;grid-template-columns:1fr;gap:12px;margin:14px 0}.arch-col{display:grid;gap:10px}.arch-node{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;text-align:center}.arch-node strong{display:block;margin-bottom:4px}.arch-node small{color:var(--mut)}.arch-arrow{text-align:center;font-size:1.5rem;font-weight:800;color:var(--warn);line-height:1}.arch-core{background:var(--soft);border:2px solid var(--acc);border-radius:14px;padding:14px;text-align:center}.arch-core strong{display:block;margin-bottom:4px}.arch-caption{color:var(--mut);font-size:.85rem;text-align:center;margin:4px 0 0}@media(min-width:700px){.arch{grid-template-columns:1fr auto 1.15fr auto 1fr;align-items:stretch}.arch-arrow{display:flex;align-items:center;justify-content:center;padding:0 4px}.arch-col{align-content:center}}
+
+</style>
+</head>
+<body>
+<nav role="tablist" aria-label="Pantallas">
+  <button role="tab" id="t-problema" aria-selected="true">1 · El problema y la propuesta</button>
+  <button role="tab" id="t-prioridades" aria-selected="false">2 · Prioridades y resultados</button>
+</nav>
+<main>
+
+<section class="screen on" id="problema">
+  <p class="kick">Proyecto de aplicación · Transformación digital en la cadena de suministros</p>
+  <h1>Grupo Éxito: prometer lo que llega, saber dónde está y cuánto cuesta</h1>
+  <p class="sub">Mi propuesta para la categoría de hogar y no alimentos</p>
+
+  <h2>Quién es Éxito hoy</h2>
+  <div class="grid">
+    <div class="card stat"><b>$2,3 billones</b><span>ventas omnicanal en Colombia en 2025 (14,1 % de sus ventas en el país)</span></div>
+    <div class="card stat"><b>+26 millones</b><span>órdenes omnicanal en el año</span></div>
+    <div class="card stat"><b>+8,5 %</b><span>crecimiento omnicanal de las categorías de no alimentos</span></div>
+  </div>
+  <p class="src">Fuente: Grupo Éxito, Informe de gestión 2025. Combina tiendas, e-commerce, apps, WhatsApp, marketplace y Click&amp;Collect, con Rappi como aliado de última milla.</p>
+
+  <h2>Lo que vi en mi prueba de compra</h2>
+  <div class="grid">
+    <div class="card"><span class="tag">OBSERVADO</span><h3>Un proceso de 4 pasos</h3><p>Carrito, datos, entrega y pago. Pide aceptar los términos de Éxito y los del marketplace.</p></div>
+    <div class="card"><span class="tag">OBSERVADO</span><h3>Vendedor externo</h3><p>El mueble aparecía como “vendido por” un tercero, no por Éxito.</p></div>
+    <div class="card"><span class="tag">OBSERVADO</span><h3>Una sola opción de entrega</h3><p>Solo vi envío a domicilio; no apareció retiro en tienda para ese producto.</p></div>
+    <div class="card"><span class="tag">OBSERVADO</span><h3>Fecha muy abierta</h3><p>Entrega prometida entre el 30 de noviembre y el 11 de diciembre, con envío gratis.</p></div>
+  </div>
+  <div class="note"><b>Hipótesis a validar:</b> cuando entrega un vendedor externo, la promesa al cliente se vuelve menos precisa y más difícil de seguir. <br><b>Límite de mi prueba:</b> la hice el 27 de noviembre de 2026 con destino a Cali y sin pagar, así que no evalúa cumplimiento, seguimiento ni devoluciones.</div>
+
+  <h2>El reto central</h2>
+  <div class="chips"><span>1. Prometer solo lo que realmente se puede cumplir</span><span>2. Saber dónde está cada pedido y quién lo tiene</span><span>3. Saber cuánto cuesta cada pedido</span></div>
+
+  <h2>Mi propuesta en tres piezas</h2>
+  <div class="grid">
+    <div class="card"><h3>1. Promesa y devoluciones claras</h3><p>Una sola cifra de disponibilidad y estados del pedido iguales para todos los canales.</p>
+      <details><summary>Ver más</summary><ul><li>Reserva el producto desde que se confirma el pago.</li><li>Retiro en tienda y devolución con los mismos estados y motivos.</li><li>Fecha prometida con el plazo real de cada vendedor.</li></ul></details></div>
+    <div class="card"><h3>2. Datos en el lugar justo</h3><p>Lo urgente se decide donde ocurre; lo masivo, en la nube.</p>
+      <details><summary>Ver más</summary><ul><li>Lectores y sensores en bodega y vehículos para alertar daños o retrasos al instante.</li><li>La nube guarda el historial y analiza rutas y proveedores.</li><li>Un registro verificable solo para los hitos clave con vendedores y transportistas.</li></ul></details></div>
+    <div class="card"><h3>3. Torre de control</h3><p>ERP, costo por pedido y un tablero para decidir con datos.</p>
+      <details><summary>Ver más</summary><ul><li>Costos de almacenamiento, alistamiento, transporte, devoluciones y reprocesos ligados a cada pedido.</li><li>13 indicadores en 4 dimensiones.</li><li>Dos predicciones: quiebres de inventario y retrasos por proveedor o zona.</li></ul></details></div>
+  </div>
+
+  <h2>Arquitectura conceptual de la solución</h2>
+  <p class="sub">Una visión de cómo se conectan los canales, los datos operativos y el control logístico.</p>
+  <div class="arch" aria-label="Diagrama conceptual de arquitectura logística omnicanal">
+    <div class="arch-col">
+      <div class="arch-node"><strong>Canales de venta</strong><small>Tiendas · Web · App · Marketplace · WhatsApp</small></div>
+      <div class="arch-node"><strong>Aliados logísticos</strong><small>Vendedores · Transportistas · Última milla</small></div>
+    </div>
+    <div class="arch-arrow" aria-hidden="true">→</div>
+    <div class="arch-col">
+      <div class="arch-core"><strong>Integración y coordinación</strong><small>Pedidos · Inventario unificado · Disponibilidad · Promesa de entrega</small></div>
+      <div class="arch-node"><strong>Operación conectada</strong><small>Lectores y sensores · Alertas · Seguimiento de hitos</small></div>
+    </div>
+    <div class="arch-arrow" aria-hidden="true">→</div>
+    <div class="arch-col">
+      <div class="arch-node"><strong>Plataforma de datos</strong><small>Procesamiento local · Nube · Historial · ERP</small></div>
+      <div class="arch-core"><strong>Torre de control</strong><small>Indicadores · Costos · Predicción de retrasos y quiebres</small></div>
+    </div>
+  </div>
+  <p class="arch-caption">Flujo conceptual propuesto: integrar la información de canales y operación para tomar decisiones y mejorar la promesa al cliente.</p>
+
+  <div class="pn"><span></span><button data-go="prioridades">Siguiente: prioridades →</button></div>
+</section>
+
+<section class="screen" id="prioridades">
+  <p class="kick">Propuesta de implementación</p>
+  <h1>Qué va primero y por qué</h1>
+  <p class="sub">Tres fases, de lo más rápido a lo más ambicioso (plazos de diseño, a ajustar con la empresa)</p>
+
+  <div class="grid" style="margin-top:14px">
+    <div class="card phase"><span class="tag">FASE 1 · 0 A 3 MESES</span><h3>Victorias rápidas</h3><p>Lo que el cliente ve primero.</p>
+      <details><summary>Por qué primero</summary><ul><li>Fecha prometida con el plazo real de cada vendedor.</li><li>Estados del pedido y motivos de devolución unificados.</li><li>Medir cumplimiento y costo por pedido en hogar.</li></ul><p>No depende de tecnología nueva y reduce reclamos pronto.</p></details></div>
+    <div class="card phase"><span class="tag">FASE 2 · 3 A 9 MESES</span><h3>Integración</h3><p>Que todos los canales vean lo mismo.</p>
+      <details><summary>Por qué segundo</summary><ul><li>Una sola disponibilidad entre tienda, bodega y marketplace.</li><li>Datos maestros limpios y seguimiento con aliados.</li><li>Lectores y sensores en los puntos prioritarios.</li></ul><p>Riesgo: resistencia de vendedores externos a compartir datos.</p></details></div>
+    <div class="card phase"><span class="tag">FASE 3 · 9 A 18 MESES</span><h3>Anticipar</h3><p>Pasar de reaccionar a prever.</p>
+      <details><summary>Por qué al final</summary><ul><li>Tablero completo con los 13 indicadores.</li><li>Predicción de quiebres y de retrasos.</li><li>Registro verificable de hitos con vendedores clave.</li></ul><p>Predecir sobre datos que no coinciden da resultados distorsionados; por eso va después.</p></details></div>
+  </div>
+
+  <h2>Resultados que mediría</h2>
+  <div class="grid">
+    <div class="card"><h3>Servicio</h3><p>Entregas a tiempo y completas, y menos reclamos.</p></div>
+    <div class="card"><h3>Costo total</h3><p>Saber cuánto cuesta cada pedido y ajustar el envío gratis por zona. En Colombia el transporte pesa 44,5 % del costo logístico.</p></div>
+    <div class="card"><h3>Resiliencia y seguridad</h3><p>Seguir operando sin conexión y cuidar los datos personales (Ley 1581).</p></div>
+    <div class="card"><h3>Sostenibilidad</h3><p>Menos kilómetros por mejores rutas y emisiones por pedido medidas.</p></div>
+  </div>
+
+  <h2>13 indicadores en 4 dimensiones</h2>
+  <div class="chips"><span><b>Servicio:</b> cumplimiento a tiempo y completo · tiempo de ciclo · reclamos por 100 pedidos</span><span><b>Inventario:</b> disponibilidad · quiebres · días de inventario</span><span><b>Proveedores:</b> entrega a tiempo · calidad · variabilidad del plazo</span><span><b>Finanzas:</b> costo por pedido · devoluciones · margen tras logística · emisiones por pedido</span></div>
+
+  <div class="pn"><button class="g" data-go="problema">← Anterior</button><span></span></div>
+
+  <footer>
+    <b>Fuentes:</b> Grupo Éxito (2026), Informe de gestión 2025 e Informe de resultados 4T25 · Departamento Nacional de Planeación (2025), Encuesta Nacional Logística 2024 · REDSUMMA Education (2026), lecturas de la unidad · Prueba propia de compra simulada, 27 de noviembre de 2026.
+  </footer>
+</section>
+
+</main>
+<script>
+var ids=["problema","prioridades"];
+function show(id){
+  if(ids.indexOf(id)<0)id=ids[0];
+  ids.forEach(function(i){
+    document.getElementById(i).classList.toggle("on",i===id);
+    document.getElementById("t-"+i).setAttribute("aria-selected",i===id?"true":"false");
+  });
+  window.scrollTo(0,0);
+}
+ids.forEach(function(i){document.getElementById("t-"+i).addEventListener("click",function(){location.hash=i;});});
+document.querySelectorAll("[data-go]").forEach(function(b){b.addEventListener("click",function(){location.hash=b.getAttribute("data-go");});});
+window.addEventListener("hashchange",function(){show(location.hash.slice(1));});
+show(location.hash.slice(1));
+</script>
+</body>
+</html>
