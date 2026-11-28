@@ -40,8 +40,20 @@ details p,details ul{font-size:.92rem;color:var(--mut)}
 .pn button.g{background:var(--card);color:var(--fg);border:1px solid var(--line)}
 footer{margin-top:28px;border-top:1px solid var(--line);padding-top:12px;color:var(--mut);font-size:.8rem}
 
-.arch{display:grid;grid-template-columns:1fr;gap:12px;margin:14px 0}.arch-col{display:grid;gap:10px}.arch-node{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;text-align:center}.arch-node strong{display:block;margin-bottom:4px}.arch-node small{color:var(--mut)}.arch-arrow{text-align:center;font-size:1.5rem;font-weight:800;color:var(--warn);line-height:1}.arch-core{background:var(--soft);border:2px solid var(--acc);border-radius:14px;padding:14px;text-align:center}.arch-core strong{display:block;margin-bottom:4px}.arch-caption{color:var(--mut);font-size:.85rem;text-align:center;margin:4px 0 0}@media(min-width:700px){.arch{grid-template-columns:1fr auto 1.15fr auto 1fr;align-items:stretch}.arch-arrow{display:flex;align-items:center;justify-content:center;padding:0 4px}.arch-col{align-content:center}}
-
+.arch{display:grid;grid-template-columns:1fr;gap:12px;margin:14px 0}
+.arch-col{display:grid;gap:10px}
+.arch-node{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px;text-align:center}
+.arch-node strong{display:block;margin-bottom:4px}
+.arch-node small{color:var(--mut)}
+.arch-arrow{text-align:center;font-size:1.5rem;font-weight:800;color:var(--warn);line-height:1}
+.arch-core{background:var(--soft);border:2px solid var(--acc);border-radius:14px;padding:14px;text-align:center}
+.arch-core strong{display:block;margin-bottom:4px}
+.arch-caption{color:var(--mut);font-size:.85rem;text-align:center;margin:4px 0 0}
+@media(min-width:700px){
+  .arch{grid-template-columns:1fr auto 1.15fr auto 1fr;align-items:stretch}
+  .arch-arrow{display:flex;align-items:center;justify-content:center;padding:0 4px}
+  .arch-col{align-content:center}
+}
 </style>
 </head>
 <body>
@@ -67,11 +79,11 @@ footer{margin-top:28px;border-top:1px solid var(--line);padding-top:12px;color:v
   <h2>Lo que vi en mi prueba de compra</h2>
   <div class="grid">
     <div class="card"><span class="tag">OBSERVADO</span><h3>Un proceso de 4 pasos</h3><p>Carrito, datos, entrega y pago. Pide aceptar los términos de Éxito y los del marketplace.</p></div>
-    <div class="card"><span class="tag">OBSERVADO</span><h3>Vendedor externo</h3><p>El mueble aparecía como “vendido por” un tercero, no por Éxito.</p></div>
-    <div class="card"><span class="tag">OBSERVADO</span><h3>Una sola opción de entrega</h3><p>Solo vi envío a domicilio; no apareció retiro en tienda para ese producto.</p></div>
-    <div class="card"><span class="tag">OBSERVADO</span><h3>Fecha muy abierta</h3><p>Entrega prometida entre el 30 de noviembre y el 11 de diciembre, con envío gratis.</p></div>
+    <div class="card"><span class="tag">OBSERVADO</span><h3>Quién vende cambia la promesa</h3><p>Un mueble de un vendedor externo ofreció solo domicilio, con entrega entre el 30 de noviembre y el 11 de diciembre. Otro producto, vendido por Éxito, prometió entre el 30 de noviembre y el 4 de diciembre.</p></div>
+    <div class="card"><span class="tag">OBSERVADO</span><h3>Sí hay retiro en tienda</h3><p>Con el producto vendido por Éxito apareció “Compra y Recoge”: 9 almacenes en Cali, gratis, pero listo en hasta 7 días hábiles, más lento que el domicilio.</p></div>
+    <div class="card"><span class="tag">OBSERVADO</span><h3>Envío gratis con condiciones</h3><p>El envío salió gratis en ambos, y un aviso indica que aplica desde $250.000 en marcas participantes.</p></div>
   </div>
-  <div class="note"><b>Hipótesis a validar:</b> cuando entrega un vendedor externo, la promesa al cliente se vuelve menos precisa y más difícil de seguir. <br><b>Límite de mi prueba:</b> la hice el 27 de noviembre de 2026 con destino a Cali y sin pagar, así que no evalúa cumplimiento, seguimiento ni devoluciones.</div>
+  <div class="note"><b>Hipótesis a validar:</b> cuando entrega un vendedor externo, la promesa al cliente se vuelve menos precisa y más difícil de seguir. <br><b>Qué mide mi prueba:</b> la promesa que Éxito le hace al cliente antes de pagar (opciones, plazos y condiciones) en dos productos, con destino a Cali, el 27 de noviembre de 2026.</div>
 
   <h2>El reto central</h2>
   <div class="chips"><span>1. Prometer solo lo que realmente se puede cumplir</span><span>2. Saber dónde está cada pedido y quién lo tiene</span><span>3. Saber cuánto cuesta cada pedido</span></div>
@@ -137,7 +149,7 @@ footer{margin-top:28px;border-top:1px solid var(--line);padding-top:12px;color:v
   <div class="pn"><button class="g" data-go="problema">← Anterior</button><span></span></div>
 
   <footer>
-    <b>Fuentes:</b> Grupo Éxito (2026), Informe de gestión 2025 e Informe de resultados 4T25 · Departamento Nacional de Planeación (2025), Encuesta Nacional Logística 2024 · REDSUMMA Education (2026), lecturas de la unidad · Prueba propia de compra simulada, 27 de noviembre de 2026.
+    <b>Fuentes:</b> Grupo Éxito (2026), Informe de gestión 2025 e Informe de resultados 4T25 · Departamento Nacional de Planeación (2025), Encuesta Nacional Logística 2024 · REDSUMMA Education (2026), lecturas de la unidad · Prueba propia: recorrido de compra hasta el paso de pago, 27 de noviembre de 2026.
   </footer>
 </section>
 
